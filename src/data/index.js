@@ -1,8 +1,8 @@
 export const PHONE = '+996 220 453 408'
-export const PHONE2 = '+996 704 425 356'
-export const WA_LINK = 'https://wa.me/996704425356'
+export const PHONE2 = '+996 220 458 408'
+export const WA_LINK = 'https://wa.me/996220453408'
 export const TEL_LINK = 'tel:+996220453408'
-export const TEL_LINK2 = 'tel:+996704425356'
+export const TEL_LINK2 = 'tel:+996220453408'
 export const INSTA =
  'https://www.instagram.com/amanat_porter_kg/' 
 export const services = [
