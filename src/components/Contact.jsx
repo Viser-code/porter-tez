@@ -12,7 +12,7 @@ const contactItems = [
   {
     icon: '💬',
     title: 'WhatsApp',
-    val: '+996 704 425 356',
+    val: '+996 220 453 408',
     href: WA_LINK,
   },
   {
