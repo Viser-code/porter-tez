@@ -2,9 +2,9 @@ import { useEffect, useState } from 'react'
 
 const PHONE1 = '+996 220 453 408'
 const TEL1 = 'tel:+996 220 453 408'
-const PHONE2 = '+996 0220 453 408'
+const PHONE2 = '+996 220 453 408'
 const TEL2 = 'tel:+996220453408'
-const WA_LINK = 'https://wa.me/996704425356'
+const WA_LINK = 'https://wa.me/996220453408'
 const TG_LINK = 'https://t.me/Ulan_9393'
 
 export default function FloatingButtons() {
